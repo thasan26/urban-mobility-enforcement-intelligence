@@ -1,0 +1,24 @@
+Urban Mobility & Curbside Enforcement Intelligence Platform
+=================================================================
+
+Total records analyzed: 5,000
+Date range: 2023-08-04 00:00:00 to 2027-02-28 00:00:00
+
+Top violation types:
+violation_description_clean
+BUS LANE VIOLATION    15
+Name: count, dtype: int64
+
+Top streets:
+street_name_clean
+BROADWAY           82
+ST NICHOLAS AVE    46
+1ST AVE            40
+SB                 35
+PARK AVE           33
+8TH AVE            28
+FMCP               27
+GRAND CONCOURSE    26
+37 AVE             25
+WASHINGTON AVE     25
+Name: count, dtype: int64
