@@ -62,16 +62,6 @@ The analysis helps identify:
 - Weekday vs. weekend enforcement patterns
 - Operational patterns relevant to curb management and traffic planning
 
-## Resume Version
-**Urban Mobility & Curbside Enforcement Intelligence Platform**  
-Python · Pandas · Matplotlib · Jupyter Notebook · NYC Open Data
-
-- Developed a data-driven analytics platform to evaluate NYC curbside enforcement activity using multi-year municipal parking violation records.
-- Performed end-to-end data preprocessing, including missing-value handling, date/time normalization, borough and street-name standardization, and violation-category grouping.
-- Conducted temporal and geographic trend analysis to identify high-frequency violation patterns, peak enforcement windows, and recurring hotspot corridors across the city.
-- Built executive-style visualizations highlighting top violation codes, heavily cited streets, weekday enforcement trends, and hour-by-hour violation distribution.
-- Translated raw municipal datasets into operational insights relevant to transportation planning, curb management, roadway safety, and public infrastructure decision-making.
-
 ## How to Run
 1. Clone the repository.
 2. Install dependencies:
